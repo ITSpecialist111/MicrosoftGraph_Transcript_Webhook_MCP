@@ -572,6 +572,23 @@ curl -s -X POST http://localhost:8080/notifications \
 
 ---
 
+## Disclaimer
+
+This MCP server is an **independent open-source project** built as a community resource. It is based on the official [Microsoft Learn documentation for the Microsoft Graph API](https://learn.microsoft.com/en-us/graph/api/overview) and follows the publicly documented patterns for [change notifications](https://learn.microsoft.com/en-us/graph/api/resources/webhooks) and [online meeting transcripts/recordings](https://learn.microsoft.com/en-us/graph/changenotifications-for-onlinemeeting).
+
+**This project is provided "as is", without warranty of any kind, express or implied.** The author(s) accept no liability for any damages, data loss, security incidents, or other issues arising from the use of this software. You are solely responsible for:
+
+- Reviewing and understanding the code before deploying it in your environment
+- Securing your Azure App Registration credentials and permissions
+- Complying with your organisation's data governance and privacy policies
+- Ensuring appropriate access controls when using application-level permissions that access all users' meeting data
+
+This project is **not affiliated with, endorsed by, or supported by Microsoft**. Microsoft Graph, Microsoft Teams, Azure, and Copilot Studio are trademarks of Microsoft Corporation.
+
+Use at your own risk. Always test in a non-production environment first.
+
+---
+
 ## License
 
 MIT
